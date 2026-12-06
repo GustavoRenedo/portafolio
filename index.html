@@ -95,7 +95,7 @@
     <section class="about" id="sobremi">
         <h2 class="heading">Sobre <span>Mí</span><span class="animate scroll" style="--1:1;"></span></h2>
         <div class="about-img">
-            <img src="home-perfil.webp" alt="Gustavo Lopez Renedo" loading="lazy">
+            <img src="img/Perfil-Gus-Lopez-2026.webp" alt="Gustavo Lopez Renedo" loading="lazy">
             <span class="animate scroll" style="--1:2;"></span>
         </div>
 
@@ -114,6 +114,106 @@
                 <span class="animate scroll" style="--1:5;"></span>
             </div>
         </div>
+
+        <!-- ICONOS DE TECNOLOGÍAS -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+        <section class="tech-marquee" aria-label="Tecnologías y herramientas">
+
+            <div class="tech-track">
+
+                <!-- Grupo original -->
+                <div class="tech-group">
+
+                    <div class="tech-item">
+                        <i class="devicon-php-plain"></i>
+                        <span>PHP</span>
+                    </div>
+
+                    <div class="tech-item">
+                        <i class="devicon-html5-plain"></i>
+                        <span>HTML5</span>
+                    </div>
+
+                    <div class="tech-item">
+                        <i class="devicon-css3-plain"></i>
+                        <span>CSS3</span>
+                    </div>
+
+                    <div class="tech-item">
+                        <i class="devicon-javascript-plain"></i>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="tech-item">
+                        <i class="devicon-bootstrap-plain"></i>
+                        <span>Bootstrap</span>
+                    </div>
+
+                    <div class="tech-item">
+                        <i class="devicon-python-plain"></i>
+                        <span>Python</span>
+                    </div>
+
+                    <div class="tech-item">
+                        <i class="devicon-django-plain"></i>
+                        <span>Django</span>
+                    </div>
+
+                    <div class="tech-item">
+                        <i class="devicon-mysql-plain"></i>
+                        <span>MySQL</span>
+                    </div>
+
+                    <div class="tech-item">
+                        <i class="devicon-wordpress-plain"></i>
+                        <span>WordPress</span>
+                    </div>
+
+                    <div class="tech-item">
+                        <i class="devicon-git-plain"></i>
+                        <span>Git</span>
+                    </div>
+
+                    <div class="tech-item">
+                        <i class="devicon-github-original"></i>
+                        <span>GitHub</span>
+                    </div>
+
+                    <div class="tech-item">
+                        <i class="devicon-figma-plain"></i>
+                        <span>Figma</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+
+                const track = document.querySelector('.tech-track');
+                const originalGroup = track.querySelector('.tech-group');
+
+                if (!track || !originalGroup) return;
+
+                // Duplicar el grupo para crear el efecto infinito
+                const clone = originalGroup.cloneNode(true);
+
+                clone.setAttribute('aria-hidden', 'true');
+
+                // Evitar que los elementos duplicados sean accesibles
+                clone.querySelectorAll('*').forEach(element => {
+                    element.setAttribute('aria-hidden', 'true');
+                });
+
+                track.appendChild(clone);
+
+            });
+        </script>
+
 
     </section>
 
@@ -232,6 +332,21 @@
         <div class="contained1">
 
             <div class="cards">
+                <a href="sitio-web-principal-cesehsa.html">
+                    <img src="img/cesehsa-oficial-Miniatura.webp" loading="lazy" alt="Sitio web Cesehsa oficial">
+                    <div class="card-text">Sitio Web | CESEHSA</div>
+                </a>
+            </div>
+
+            <div class="cards">
+                <a href="sitio-web-unidades-hidraulicas.html">
+                    <img src="img/Unidades-hidraulicas-Miniatura.webp" loading="lazy"
+                        alt="Sitio web Unidades hidráulicas">
+                    <div class="card-text">Sitio Web | Unidades hidráulicas</div>
+                </a>
+            </div>
+
+            <div class="cards">
                 <a href="sitio-web-nachi.html">
                     <img src="img/Nachi-800-Miniatura.webp" loading="lazy" alt="Sitio web Nachi">
                     <div class="card-text">Sitio Web | Nachi</div>
@@ -249,20 +364,6 @@
                 <a href="sitio-web-destaco.html">
                     <img src="img/Clamps-Miniatura.webp" loading="lazy" alt="Sitio web Destaco">
                     <div class="card-text">Sitio Web | Destaco</div>
-                </a>
-            </div>
-
-            <div class="cards">
-                <a href="sitio-web-alfa-laval.html">
-                    <img src="img/Intercambio-de-calor-Miniatura.webp" loading="lazy" alt="Sitio web Alfa Laval">
-                    <div class="card-text">Sitio Web | Alfa Laval</div>
-                </a>
-            </div>
-
-            <div class="cards">
-                <a href="sitio-web-equipo-hidraulico.html">
-                    <img src="img/Equipo-Hidraulico-Miniatura.webp" loading="lazy" alt="Sitio web Alfa Laval">
-                    <div class="card-text">Sitio Web | Equipo Hidráulico</div>
                 </a>
             </div>
 

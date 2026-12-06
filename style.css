@@ -446,6 +446,134 @@ section {
     }
 }
 
+/* Contenedor Tecnologias */
+.tech-marquee {
+    --tech-gap: 65px;
+    --tech-size: 42px;
+    --tech-speed: 35s;
+
+    width: 100%;
+    min-height: 0;
+    height: auto;
+    overflow: hidden;
+    position: relative;
+    padding: 20px 0 0;
+    margin-bottom: 10px;
+}
+
+/* PISTA ANIMADA */
+.tech-track {
+    display: flex;
+    width: max-content;
+    animation: tech-scroll var(--tech-speed) linear infinite;
+    will-change: transform;
+}
+
+/* GRUPOS DE ICONOS */
+.tech-group {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    gap: var(--tech-gap);
+    padding-right: var(--tech-gap);
+}
+
+/* CADA TECNOLOGÍA */
+.tech-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-width: 75px;
+    color: #888;
+    transition: color .3s ease, transform .3s ease;
+}
+
+/* ICONOS */
+.tech-item i {
+    font-size: var(--tech-size);
+    line-height: 1;
+    transition: transform .3s ease, color .3s ease;
+}
+
+/* NOMBRES */
+.tech-item span {
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .5px;
+    white-space: nowrap;
+}
+
+/* EFECTO HOVER */
+.tech-item:hover {
+    color: #9b5de5;
+    transform: translateY(-5px);
+}
+
+.tech-item:hover i {
+    transform: scale(1.18);
+}
+
+/* PAUSAR AL INTERACTUAR */
+.tech-marquee:hover .tech-track {
+    animation-play-state: paused;
+}
+
+/* ANIMACIÓN INFINITA */
+@keyframes tech-scroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* TABLETS */
+@media (max-width: 768px) {
+    .tech-marquee {
+        --tech-gap: 40px;
+        --tech-size: 36px;
+        --tech-speed: 28s;
+    }
+
+    .tech-item {
+        min-width: 65px;
+    }
+
+    .tech-item span {
+        font-size: 11px;
+    }
+}
+
+/* MÓVILES */
+@media (max-width: 480px) {
+    .tech-marquee {
+        --tech-gap: 30px;
+        --tech-size: 32px;
+        --tech-speed: 23s;
+        padding: 15px 0;
+    }
+
+    .tech-item {
+        min-width: 55px;
+        gap: 8px;
+    }
+
+    .tech-item span {
+        font-size: 10px;
+    }
+}
+
+/* ACCESIBILIDAD */
+@media (prefers-reduced-motion: reduce) {
+    .tech-track {
+        animation: none;
+    }
+}
+
 
 
 /********************************************** MI RECORRIDO*************************************************/
